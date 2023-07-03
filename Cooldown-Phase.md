@@ -1,0 +1,1 @@
+The cooldown phase is the time between the last storm phase and the next calm phase. No events take place during this time.
